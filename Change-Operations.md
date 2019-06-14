@@ -1,36 +1,36 @@
 * Object
-  * Add Class
-  * Add Instance
-  * Remove Object
-  * Change Object Name
-  * Change Object Level
-  * Change Object Of
-  * Add/Remove Object Parents
+  * [[Add Class|Change Operation:Add Class]]
+  * [[Add Instance|Change Operation:Add Instance]]
+  * [[Remove Object|Change Operation:Remove Object]]
+  * [[Change Object Name|Change Operation:Change Object Name]]
+  * [[Change Object Level|Change Operation:Change Object Level]]
+  * [[Change Object Of|Change Operation:Change Object Of]]
+  * [[Add/Remove/Change Object Parents|Change Operation:Change Object Parents]]
 * Attribute
-  * Add Attribute
-  * Remove Attribute
-  * Change Attribute Name
-  * Change Attribute Level
-  * Change Attribute Type
-  * Change Attribute Owner
-  * Change Attribute Multiplicity
+  * [[Add Attribute|Change Operation:Add Attribute]]
+  * [[Remove Attribute|Change Operation:Remove Attribute]]
+  * [[Change Attribute Name|Change Operation:Change Attribute Name]]
+  * [[Change Attribute Level|Change Operation:Change Attribute Level]]
+  * [[Change Attribute Type|Change Operation:Change Attribute Type]]
+  * [[Change Attribute Owner|Change Operation:Change Attribute Owner]]
+  * [[Change Attribute Multiplicity|Change Operation:Change Attribute Multiplicity]]
 * Association
-  * Add Association
-  * Remove Association
-  * Change Association Name
-  * Change Association Level
-  * Change Attribute Target
-  * Change Attribute Multiplicity
+  * [[Add Association|Change Operation:Add Association]]
+  * [[Remove Association|Change Operation:Remove Association]]
+  * [[Change Association Name|Change Operation:Change Association Name]]
+  * [[Change Association Level|Change Operation:Change Association Level]]
+  * [[Change Attribute Target|Change Operation:Change Attribute Target]]
+  * [[Change Attribute Multiplicity|Change Operation:Change Attribute Multiplicity]]
 * Operation
-  * Add Operation
-  * Remove Operation
-  * Change Operation Name
-  * Change Operation Level
-  * Change Operation ReturnType
-  * Change Operation Arguments
-  * Change Operation Body
-  * Change Operation Monitorability
+  * [[Add Operation|Change Operation:Add Operation]]
+  * [[Remove Operation|Change Operation:Remove Operation]]
+  * [[Change Operation Name|Change Operation:[Change Operation Name]]
+  * [[Change Operation Level|Change Operation:Change Operation Level]]
+  * [[Change Operation ReturnType|Change Operation:Change Operation Type]]
+  * [[Change Operation Arguments|Change Operation:Change Operation Arguments]]
+  * [[Change Operation Body|Change Operation:Change Operation Body]]
+  * [[Change Operation Monitorability|Change Operation:Change Operation Monitorability]]
 * Slot
-  * Add/Remove/Change Slot value
+  * [[Add/Remove/Change Slot value|Change Operation:Change Slot value]]
 * Association Instance
-  * Add/Remove/Change Association Instance
+  * [[Add/Remove/Change Association Instance|Change Operation:Change Association Instance]]
