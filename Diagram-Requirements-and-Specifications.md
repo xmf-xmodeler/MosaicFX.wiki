@@ -1,5 +1,5 @@
 * Functionality
-  * Create and Modify Elements
+  * [[Change Operations]] & [[Change Operation Dialogs|Dialogs]]
   * Saving and Loading (also Import & Export)
     * Images
     * Instruction sets
