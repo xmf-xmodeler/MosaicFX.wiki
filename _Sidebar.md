@@ -1,5 +1,5 @@
 [//]: <> (Indention takes 4 spaces)
-# Tree
+# Table of Contents
 * [Home][home]
 * [Requirements and Specifications][req]
     * [Class Appearance][classAppearance]
