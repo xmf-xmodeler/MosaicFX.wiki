@@ -1,5 +1,4 @@
 [//]: <> (Indention takes 4 spaces)
-# Table of Contents
 * [Home][home]
 * [Requirements and Specifications][req]
     * [Class Appearance][classAppearance]
