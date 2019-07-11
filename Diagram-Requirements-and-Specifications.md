@@ -1,5 +1,5 @@
 * Functionality
-  * [[Change Operations]] & [[Change Operation Dialogs|Dialogs]]
+  * [[Change Operations]] & [[Change Operation]] & [[Dialogs]]
   * Saving and Loading (also Import & Export)
     * Images
     * Instruction sets
@@ -7,8 +7,9 @@
   * connection with other [[XModeler]] parts
     * tree view
     * console
-
 * Usability
   * Zoom behaviour
   * Buttons and Menus
   * Information shown
+    * [[FMMLxObject Box Appearance]]
+    * [[Level Appearance]]
