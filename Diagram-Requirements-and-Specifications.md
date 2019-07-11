@@ -13,6 +13,3 @@
   * Information shown
     * [[FMMLxObject Box Appearance]]
     * [[Class Appearance]]
-
-
-label-req, label-specs
