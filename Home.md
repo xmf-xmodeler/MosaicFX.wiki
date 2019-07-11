@@ -1,5 +1,3 @@
-# Home
-
 ###### LE4MM is an international research cooperation between University of Duisburg-Essen & Aston University Birmingham
 <img src="https://static.wiwi.uni-due.de/ude2018/Images/UDE-logo-claim.svg" width=200>
 <img src="https://www.unibaggage.com/shipping/wp-content/uploads/2015/11/photo.png" width=200>
