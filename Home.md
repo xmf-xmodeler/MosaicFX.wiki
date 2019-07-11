@@ -13,3 +13,6 @@ It enables relaxing essential conflicts of system design and the construction of
 * empower users to adapt the system to their needs are aware of the context it operates in
 
 ***
+
+##### Ideas for GitHUB Wiki:
+* For better overview, use _Anchors_ forAll sub pages to put them on a coherent OnePageLayout instead of creating thousands of sub pages
