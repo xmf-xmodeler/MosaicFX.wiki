@@ -15,4 +15,7 @@ It enables relaxing essential conflicts of system design and the construction of
 ***
 
 ##### Ideas for GitHUB Wiki:
-For better overview, use _Anchors_ primarily for sub pages to put them on a coherent OnePageLayout instead of creating thousands of sub pages in hierarchy ([Good Wiki Design Example](https://github.com/Netflix/Hystrix/wiki/Getting-Started#hello))
+* For full-text lookup you can use the usual GitHUB Search <https://github.com/search?q=>
+
+* For better overview, use _Anchors_ primarily for sub pages to put them on a coherent OnePageLayout instead of creating thousands of sub pages in hierarchy ([Good Wiki Design Example](https://github.com/Netflix/Hystrix/wiki/Getting-Started#hello))
+
