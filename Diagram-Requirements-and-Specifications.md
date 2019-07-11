@@ -12,4 +12,4 @@
   * Buttons and Menus
   * Information shown
     * [[FMMLxObject Box Appearance]]
-    * [[Level Appearance]]
+    * [[Class Appearance]]
