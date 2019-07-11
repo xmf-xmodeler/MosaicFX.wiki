@@ -16,7 +16,7 @@ It enables relaxing essential conflicts of system design and the construction of
 
 
 
-- [ ] [foo](#131)  
+
 [[Requirements and Specifications]]
 
 
