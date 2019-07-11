@@ -1,5 +1,5 @@
 **XModeler - Language Engineering for Multilevel Modelling**  
-[Kanban Board][kanban] | [Issues][issues] | [www.le4mm.org][web] | [Markdown Cheatsheet][markdown] | [Old Wiki][old]
+[Kanban Board][kanban] | [Issues][issues] | [LE4MM.org][web] | [Markdown Cheatsheet][markdown] | [Old Wiki][old]
 
 
 
