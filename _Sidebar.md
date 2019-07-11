@@ -1,8 +1,13 @@
+[//]: <> (Indention takes 4 spaces)
 # Tree
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Requirements and Specifications][req]
+    * [Class Appearance][classAppearance]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+
+
+
+[//]: <> (page links in variables)
+[home]: https://github.com/xmf-xmodeler/MosaicFX/wiki
+[req]: https://github.com/xmf-xmodeler/MosaicFX/wiki/Requirements-and-Specifications
+[classAppearance]: https://github.com/xmf-xmodeler/MosaicFX/wiki/Class-Appearance
