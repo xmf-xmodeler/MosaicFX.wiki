@@ -1,4 +1,5 @@
 General Requirements:
 * run on Win, Mac, Linux ([[System Requirements]])
 * [[Diagram Requirements and Specifications]]
-* [[Level Contingent [XTools2]]
+* [[Level Contingent Classes]] 
+* [[XTools2]]
