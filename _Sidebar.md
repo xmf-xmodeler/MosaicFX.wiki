@@ -1,7 +1,7 @@
 [//]: <> (Indention takes 4 spaces)
-* [Home][home]
-* [Requirements and Specifications][req]
-    * [Class Appearance][classAppearance]
+* [[Home]]
+* [[Requirements and Specifications]]
+
 
 
 
