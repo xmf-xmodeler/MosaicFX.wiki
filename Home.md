@@ -14,9 +14,9 @@ It enables relaxing essential conflicts of system design and the construction of
 * provide users with models of the software they use
 * empower users to adapt the system to their needs are aware of the context it operates in
 
+***
 
 
-![LE4MM](https://www.wi-inf.uni-duisburg-essen.de/LE4MM/wp-content/uploads/2018/04/logo_hellere_4.png "LE4MM")
 
 
 [[Requirements and Specifications]]
@@ -26,4 +26,3 @@ It enables relaxing essential conflicts of system design and the construction of
 
 
 ---
-
