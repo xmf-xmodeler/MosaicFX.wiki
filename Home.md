@@ -13,14 +13,3 @@ It enables relaxing essential conflicts of system design and the construction of
 * empower users to adapt the system to their needs are aware of the context it operates in
 
 ***
-
-
-
-
-[[Requirements and Specifications]]
-
-
-
-
-
----
