@@ -27,5 +27,3 @@ Implementing this has a low priority,
 A double click on a given line opens a specific dialog if available (usually rename)
 
 On a right click anywhere, the(?) context menu opens
-
-category-irgendwas
