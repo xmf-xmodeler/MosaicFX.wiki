@@ -28,5 +28,5 @@ A double click on a given line opens a specific dialog if available (usually ren
 
 On a right click anywhere, the(?) context menu opens
 
-
+category-irgendwas
 category-irgendwas
