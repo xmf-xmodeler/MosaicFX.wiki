@@ -1,8 +1,9 @@
-###### LE4MM is an international research cooperation between University of Duisburg-Essen & Aston University Birmingham
+###### LE4MM is an international research cooperation between University of Duisburg-Essen & Aston University Birmingham  
+**We have a public Wiki available at: [XModeler Wiki](https://www.wi-inf.uni-duisburg-essen.de/xmodeler-wiki/index.php/Main_Page)**  
 <img src="https://static.wiwi.uni-due.de/ude2018/Images/UDE-logo-claim.svg" width=200>
 <img src="https://www.unibaggage.com/shipping/wp-content/uploads/2015/11/photo.png" width=200>
 
-**We have a public Wiki available at: [XModeler Wiki](https://www.wi-inf.uni-duisburg-essen.de/xmodeler-wiki/index.php/Main_Page)**
+
 ***
 
 ### What is XModeler?  
