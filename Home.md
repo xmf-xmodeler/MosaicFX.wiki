@@ -11,5 +11,3 @@ It enables relaxing essential conflicts of system design and the construction of
 * feature a common representation of models and code
 * provide users with models of the software they use
 * empower users to adapt the system to their needs are aware of the context it operates in
-
-***
